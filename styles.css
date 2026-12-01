@@ -176,6 +176,8 @@ h1 em { font-style: normal; color: transparent; background: linear-gradient(120d
 .article-callout strong { display: block; color: var(--mint); font-size: 15px; margin-bottom: 7px; }
 .article-callout p { margin: 0; font-size: 16px; line-height: 1.6; }
 .article-callout .app-store-link { margin-top: 16px; }
+.article-callout > a.app-banner-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.article-callout > a.app-banner-link:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
 .article-content .article-callout a:not(.app-store-link) { color: var(--mint); }
 .article-intro a { color: var(--mint); }
 .article-back { display: inline-block; margin-top: 52px; }

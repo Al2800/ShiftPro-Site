@@ -1,5 +1,14 @@
 # SEO Changelog
 
+## 2026-12-01 - App Store banners on guides
+- Date merged:
+- PR: link added after the pull request is opened
+- Page URL(s) changed: https://shiftpro.uk/journal/how-to-build-a-fair-staff-rota.html, https://shiftpro.uk/journal/how-to-make-a-shift-rota.html, https://shiftpro.uk/journal/how-to-make-a-work-rota.html, https://shiftpro.uk/journal/how-to-plan-night-shifts.html, https://shiftpro.uk/journal/rotating-vs-fixed-shift-patterns.html, https://shiftpro.uk/journal/shift-rota-templates-and-patterns.html, https://shiftpro.uk/journal/shift-rota-vs-work-rota.html, https://shiftpro.uk/journal/track-actual-hours-and-pay.html, https://shiftpro.uk/journal/what-is-a-rolling-rota.html
+- Search query or queries that prompted it: User asked to make the ShiftPro app more obvious across the site. Most clicks come from NHS rota pages.
+- GSC numbers at the time: ShiftPro, 28 days: 41 clicks, 9,596 impressions, average position 13.9. NHS rota patterns page: 9 of 13 weekly clicks.
+- What changed: Added one short App Store card after the lead on each guide that had no App Store link beyond the header. The card reuses the existing article-callout style. Copy: "On your iPhone. Plan your rota, then track the shifts and pay you worked. ShiftPro is a paid download on the App Store. No account and no ads." Link text: "Get ShiftPro on the App Store". Campaign link https://apps.apple.com/app/id6757769405?pt=128448172&ct=web-banner-journal&mt=8. Titles, meta descriptions, H1s and existing body text were not changed. Pages that already had an in-article prompt were left as they are (home, guides hub, NHS shift rota patterns, what is a work rota, work rota app for iPhone, HSE shift rota patterns, NHS unsocial hours calculator). Sitemap lastmod was not changed.
+Result (check ~4 weeks after): 
+
 ## 2026-11-25 - PR #37
 - Date merged:
 - PR: #37 https://github.com/Al2800/ShiftPro-Site/pull/37
