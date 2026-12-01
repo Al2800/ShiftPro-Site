@@ -1,8 +1,8 @@
 # SEO Changelog
 
-## 2026-12-01 - App Store banners on guides
+## 2026-12-01 - PR #38
 - Date merged:
-- PR: link added after the pull request is opened
+- PR: #38 https://github.com/Al2800/ShiftPro-Site/pull/38
 - Page URL(s) changed: https://shiftpro.uk/journal/how-to-build-a-fair-staff-rota.html, https://shiftpro.uk/journal/how-to-make-a-shift-rota.html, https://shiftpro.uk/journal/how-to-make-a-work-rota.html, https://shiftpro.uk/journal/how-to-plan-night-shifts.html, https://shiftpro.uk/journal/rotating-vs-fixed-shift-patterns.html, https://shiftpro.uk/journal/shift-rota-templates-and-patterns.html, https://shiftpro.uk/journal/shift-rota-vs-work-rota.html, https://shiftpro.uk/journal/track-actual-hours-and-pay.html, https://shiftpro.uk/journal/what-is-a-rolling-rota.html
 - Search query or queries that prompted it: User asked to make the ShiftPro app more obvious across the site. Most clicks come from NHS rota pages.
 - GSC numbers at the time: ShiftPro, 28 days: 41 clicks, 9,596 impressions, average position 13.9. NHS rota patterns page: 9 of 13 weekly clicks.
