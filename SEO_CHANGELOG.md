@@ -1,5 +1,14 @@
 # SEO Changelog
 
+## 2026-12-02 - PR #TBD
+- Date merged:
+- PR: #TBD
+- Page URL(s) changed: https://shiftpro.uk/journal/work-rota-laws-uk.html (new), https://shiftpro.uk/journal/ (link added), sitemap.xml
+- Search query or queries that prompted it: "work rotas law uk", "work rotas law", "how far in advance should you get a work rota uk", "how much notice should you have of your work rota uk", "uk rota law", "work rota laws uk", "what are the laws on rotas"
+- GSC numbers at the time: sc-domain:shiftpro.uk, all countries, 2 Nov to 29 Nov 2026 (previous 28 days 5 Oct to 1 Nov 2026 in brackets). All 0 clicks, all served by /journal/what-is-a-work-rota.html. "work rotas law uk" 55 impressions, avg position 35.2 (61). "work rotas law" 52, pos 31.8 (57). "how far in advance should you get a work rota uk" 46, pos 50.9 (45). "how much notice should you have of your work rota uk" 21, pos 46.6 (7). "uk rota law" 21, pos 48.3 (14). "work rota laws uk" 18, pos 33.0 (13). "what are the laws on rotas" 11, pos 50.8 (18). Cluster total: 224 impressions (215 in the previous 28 days), 0 clicks.
+- What changed: New guide at /journal/work-rota-laws-uk.html for the rota-law and rota-notice cluster. Answer-first: UK law sets no general minimum notice for a work rota; notice is in the contract or written statement. Covers Employment Rights Act 1996 s1 (day-one written statement for jobs started on or after 6 April 2020, including hours and days), Working Time Regulations 1998 rest breaks, 11-hour daily rest, weekly rest, the 48-hour average and opt-out, and night work limits with a health assessment. Short-notice changes point to the contract, the manager, and Acas on flexibility clauses. Employment Rights Act 2025 guaranteed hours, reasonable notice and short-notice cancellation pay: GOV.UK timetable updated 2 December 2026 says those timings will be updated following consultation, and gives no date. Workers (Predictable Terms and Conditions) Act 2023: sections 1 to 3 were to start on an appointed day; legislation.gov.uk shows section 1 repealed on 6 January 2026 with no earlier in-force date (Employment Rights Act 2025 s7). Short note that Northern Ireland has its own employment law. Sources checked 2 December 2026: GOV.UK, legislation.gov.uk, Acas, nidirect. One hub card added. Sitemap URL added with lastmod 2026-12-02. what-is-a-work-rota.html was not edited.
+Result (check ~4 weeks after): 
+
 ## 2026-12-01 - PR #38
 - Date merged:
 - PR: #38 https://github.com/Al2800/ShiftPro-Site/pull/38
