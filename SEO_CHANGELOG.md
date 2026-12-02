@@ -1,8 +1,8 @@
 # SEO Changelog
 
-## 2026-12-02 - PR #TBD
+## 2026-12-02 - PR #39
 - Date merged:
-- PR: #TBD
+- PR: #39 https://github.com/Al2800/ShiftPro-Site/pull/39
 - Page URL(s) changed: https://shiftpro.uk/journal/work-rota-laws-uk.html (new), https://shiftpro.uk/journal/ (link added), sitemap.xml
 - Search query or queries that prompted it: "work rotas law uk", "work rotas law", "how far in advance should you get a work rota uk", "how much notice should you have of your work rota uk", "uk rota law", "work rota laws uk", "what are the laws on rotas"
 - GSC numbers at the time: sc-domain:shiftpro.uk, all countries, 2 Nov to 29 Nov 2026 (previous 28 days 5 Oct to 1 Nov 2026 in brackets). All 0 clicks, all served by /journal/what-is-a-work-rota.html. "work rotas law uk" 55 impressions, avg position 35.2 (61). "work rotas law" 52, pos 31.8 (57). "how far in advance should you get a work rota uk" 46, pos 50.9 (45). "how much notice should you have of your work rota uk" 21, pos 46.6 (7). "uk rota law" 21, pos 48.3 (14). "work rota laws uk" 18, pos 33.0 (13). "what are the laws on rotas" 11, pos 50.8 (18). Cluster total: 224 impressions (215 in the previous 28 days), 0 clicks.
