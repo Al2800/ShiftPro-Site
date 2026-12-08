@@ -146,6 +146,7 @@
   var bandEl = document.getElementById("band");
   var rateEl = document.getElementById("rate");
   var salaryEl = document.getElementById("salary");
+  var nextShiftId = 0;
 
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   function isoDate(d) { return d.getUTCFullYear() + "-" + pad(d.getUTCMonth() + 1) + "-" + pad(d.getUTCDate()); }
@@ -157,19 +158,21 @@
   function addShift(date, start, end, brk) {
     var row = document.createElement("div");
     row.className = "calc-shift";
+    var errorId = "shift-time-error-" + (++nextShiftId);
     row.innerHTML =
       '<label class="calc-field"><span>Date</span><input type="date" class="s-date" value="' + date + '"></label>' +
       '<label class="calc-field"><span>Start</span><input type="time" class="s-start" value="' + start + '"></label>' +
       '<label class="calc-field"><span>Finish</span><input type="time" class="s-end" value="' + end + '"></label>' +
       '<label class="calc-field"><span>Unpaid break (min)</span><input type="number" inputmode="numeric" min="0" step="5" class="s-break" value="' + brk + '"></label>' +
-      '<button type="button" class="calc-remove" aria-label="Remove shift">×</button>';
+      '<button type="button" class="calc-remove" aria-label="Remove shift">×</button>' +
+      '<p id="' + errorId + '" class="calc-hint s-time-error" style="grid-column:1 / -1;margin:0" hidden>Start and finish are the same. Enter different times to include this shift in the estimate.</p>';
     shiftsEl.appendChild(row);
   }
 
   // Classify each minute and apply NHS TCS 2.11 only to eligible weekday shifts.
   function splitShift(dateStr, start, end, brk) {
     var s = toMinutes(start), e = toMinutes(end);
-    if (e <= s) e += 1440;
+    if (e < s) e += 1440;
     var base = parseDate(dateStr);
     var startDow = base.getUTCDay();
     var wholeShiftEligible = startDow >= 1 && startDow <= 5 && BANK_HOLIDAYS.indexOf(isoDate(base)) === -1;
@@ -209,7 +212,18 @@
     shiftsEl.querySelectorAll(".calc-shift").forEach(function (row) {
       var date = row.querySelector(".s-date").value;
       var start = row.querySelector(".s-start").value;
-      var end = row.querySelector(".s-end").value;
+      var finishInput = row.querySelector(".s-end");
+      var end = finishInput.value;
+      var timeError = row.querySelector(".s-time-error");
+      var sameTime = Boolean(start && end && toMinutes(start) === toMinutes(end));
+      timeError.hidden = !sameTime;
+      if (sameTime) {
+        finishInput.setAttribute("aria-invalid", "true");
+        finishInput.setAttribute("aria-describedby", timeError.id);
+        return;
+      }
+      finishInput.removeAttribute("aria-invalid");
+      finishInput.removeAttribute("aria-describedby");
       var brk = Math.max(0, parseFloat(row.querySelector(".s-break").value) || 0);
       if (!date || !start || !end) return;
       var r = splitShift(date, start, end, brk);
