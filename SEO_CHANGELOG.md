@@ -1,5 +1,14 @@
 # SEO Changelog
 
+## 2026-12-09 - NHS exception reporting
+- Date merged: 2026-12-09
+- PR: Direct to main
+- Page URL(s) changed: https://shiftpro.uk/journal/nhs-shift-rota-patterns.html
+- Search query or queries that prompted it: None. Correctness update for readers already using the guide.
+- GSC numbers at the time: 36 clicks, 4,844 impressions, average position 6.1 over 28 final days through 6 December 2026.
+- What changed: Added the normal 28-calendar-day reporting deadline, examples of reportable shifts and breaks, and separate urgent safety escalation. Distinguished unpaid ward breaks from paid breaks under the England 2016 training contract. Source verified 9 December: NHS Employers, June 2026 version 14, Schedule 5 paragraphs 5 and 12.
+Result (check ~4 weeks after):
+
 ## 2026-12-02 - PR #39
 - Date merged:
 - PR: #39 https://github.com/Al2800/ShiftPro-Site/pull/39
