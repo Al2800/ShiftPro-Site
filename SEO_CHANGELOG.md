@@ -1,5 +1,14 @@
 # SEO Changelog
 
+## 2026-12-10 - Corrected the Continental rota example
+- Date merged: 2026-12-10
+- PR: Direct to main
+- Page URL(s) changed: https://shiftpro.uk/journal/shift-rota-templates-and-patterns.html
+- Search query or queries that prompted it: None. Correctness update for readers copying a shift pattern.
+- GSC numbers at the time: No rows for this exact page over 28 final days through 7 December 2026.
+- What changed: Replaced the incomplete 19-day sequence with an illustrative 28-day sequence and confirmed four teams starting seven positions apart cover every shift type daily. Clarified how the 8-day cycle moves across weekdays. Replaced a fatigue guarantee with qualified wording and linked HSE guidance, checked 10 December 2026.
+Result (check ~4 weeks after):
+
 ## 2026-12-09 - NHS exception reporting
 - Date merged: 2026-12-09
 - PR: Direct to main
