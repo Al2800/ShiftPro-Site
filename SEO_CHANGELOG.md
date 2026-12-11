@@ -1,5 +1,14 @@
 # SEO Changelog
 
+## 2026-12-11 - Clarified Pitman shift starts
+- Date merged: 2026-12-11
+- PR: Direct to main
+- Page URL(s) changed: https://shiftpro.uk/journal/shift-rota-templates-and-patterns.html, https://shiftpro.uk/journal/what-is-a-rolling-rota.html
+- Search query or queries that prompted it: None. Correctness update to the worked rota example and related guide.
+- GSC numbers at the time: No rows for either exact page over 28 final days through 7 December 2026.
+- What changed: Clarified start-date alignment, dated overnight shifts by their start, and distinguished one 12-hour shift per day from day-and-night coverage. Matched rolling-rota answers and FAQ data to the distinction between 8- and 14-day cycles.
+Result (check ~4 weeks after):
+
 ## 2026-12-10 - Corrected the Continental rota example
 - Date merged: 2026-12-10
 - PR: Direct to main
