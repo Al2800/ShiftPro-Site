@@ -2,7 +2,7 @@
 
 ## 2026-12-18 - Rota app page for iPhone
 - Date merged:
-- PR: pending
+- PR: #40 https://github.com/Al2800/ShiftPro-Site/pull/40
 - Page URL(s) changed: https://shiftpro.uk/journal/work-rota-app-for-iphone.html
 - Search query or queries that prompted it: "rota app" (0 clicks / 42 impressions / position 18.0, 28 days 19 Nov to 16 Dec 2026). Related intent: "work rota app", "work rota app for iPhone", "shift rota app UK".
 - GSC numbers at the time: /journal/work-rota-app-for-iphone.html: 0 clicks, 92 impressions, average position 28.2 (28 days 19 Nov to 16 Dec 2026). 7 days 10 to 16 Dec: 51 impressions, position 26.2, against 21 impressions in the prior 7 days. A Cloudflare 526 outage hit 11 to 16 Dec. Live App Store listing checked 18 Dec 2026: still v1.0, a paid download, with ShiftPro Premium subscriptions still offered.
