@@ -2,7 +2,7 @@
 
 ## 2026-12-21 - Rolling rota guide rescue
 - Date merged:
-- PR: pending
+- PR: #41 https://github.com/Al2800/ShiftPro-Site/pull/41
 - Page URL(s) changed: https://shiftpro.uk/journal/what-is-a-rolling-rota.html, https://shiftpro.uk/journal/what-is-a-work-rota.html, https://shiftpro.uk/journal/nhs-shift-rota-patterns.html, sitemap.xml
 - Search query or queries that prompted it: "rolling rota" (0 clicks / 130 impressions / position 51.9, landing mainly on /journal/what-is-a-work-rota.html), "rolling rota meaning" (0 / 111 / 31.3, same landing page), "how does a rolling rota work" (0 / 51 / 34.4, same landing page), "what is a rolling rota" (0 / 17 / 30.1 in 7 days 13 to 19 Dec 2026), "4 week rolling rota examples" (0 / 6 / 9.8, landing on /journal/).
 - GSC numbers at the time: sc-domain:shiftpro.uk, finalised through 19 Dec 2026. /journal/what-is-a-rolling-rota.html: GSC URL Inspection on 21 Dec 2026 shows "Crawled - currently not indexed" (last crawled 2026-12-02). 0 GSC rows for that URL in the 28 days 22 Nov to 19 Dec 2026. Rolling-rota queries in that 28-day window total more than 300 impressions and currently land on /journal/what-is-a-work-rota.html or /journal/. Top authority pages, same 28 days: /journal/nhs-shift-rota-patterns.html 39 clicks, 4,724 impressions, 0.83% CTR, position 6.1; /journal/what-is-a-work-rota.html 1 click, 4,101 impressions, position 13.0.
