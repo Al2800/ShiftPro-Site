@@ -1,5 +1,14 @@
 # SEO Changelog
 
+## 2026-12-21 - Rolling rota guide rescue
+- Date merged:
+- PR: pending
+- Page URL(s) changed: https://shiftpro.uk/journal/what-is-a-rolling-rota.html, https://shiftpro.uk/journal/what-is-a-work-rota.html, https://shiftpro.uk/journal/nhs-shift-rota-patterns.html, sitemap.xml
+- Search query or queries that prompted it: "rolling rota" (0 clicks / 130 impressions / position 51.9, landing mainly on /journal/what-is-a-work-rota.html), "rolling rota meaning" (0 / 111 / 31.3, same landing page), "how does a rolling rota work" (0 / 51 / 34.4, same landing page), "what is a rolling rota" (0 / 17 / 30.1 in 7 days 13 to 19 Dec 2026), "4 week rolling rota examples" (0 / 6 / 9.8, landing on /journal/).
+- GSC numbers at the time: sc-domain:shiftpro.uk, finalised through 19 Dec 2026. /journal/what-is-a-rolling-rota.html: GSC URL Inspection on 21 Dec 2026 shows "Crawled - currently not indexed" (last crawled 2026-12-02). 0 GSC rows for that URL in the 28 days 22 Nov to 19 Dec 2026. Rolling-rota queries in that 28-day window total more than 300 impressions and currently land on /journal/what-is-a-work-rota.html or /journal/. Top authority pages, same 28 days: /journal/nhs-shift-rota-patterns.html 39 clicks, 4,724 impressions, 0.83% CTR, position 6.1; /journal/what-is-a-work-rota.html 1 click, 4,101 impressions, position 13.0.
+- What changed: Rewrote /journal/what-is-a-rolling-rota.html so it answers rolling rota, rolling rota meaning, how a rolling rota works, and 4 week rolling rota examples, and so it is distinct from the work rota guide. Opening definition in UK English. Worked 4-week table from Monday 4 January 2027, with Early, Late, Night and Off, and Week 5 on Monday 1 February 2027 looping back to Week 1. Contrast with a fixed weekly rota and an ad-hoc rota. UK worker checks for bank holidays, annual leave across a cycle boundary, and actual hours against the issued rota. Four FAQs with matching FAQPage JSON-LD. App Store links above the fold, mid-article and on the end card use https://apps.apple.com/app/id6757769405?ct=web-what-is-a-rolling-rota. Copy stays on paid download, no account and no ads. No price, no currency, and no "no subscription" or "one-off" claim. Live UK listing checked 21 Dec 2026: still v1.0, a paid download, with ShiftPro Premium subscriptions still offered. Contextual links to the rolling rota guide and the 4-week example added on /journal/what-is-a-work-rota.html and /journal/nhs-shift-rota-patterns.html. Article dateModified and sitemap lastmod set to 2026-12-21 on the three edited pages. Bank holiday note still points to GOV.UK, checked 21 December 2026.
+Result (check ~4 weeks after):
+
 ## 2026-12-18 - Rota app page for iPhone
 - Date merged:
 - PR: #40 https://github.com/Al2800/ShiftPro-Site/pull/40
@@ -46,13 +55,13 @@ Result (check ~4 weeks after):
 Result (check ~4 weeks after): No rows for https://shiftpro.uk/journal/work-rota-laws-uk.html in the final 28 days through 16 Dec 2026 (19 Nov to 16 Dec). A Cloudflare 526 outage hit 11 to 16 Dec. Re-check after recovery. 
 
 ## 2026-12-01 - PR #38
-- Date merged:
+- Date merged: 2026-12-01
 - PR: #38 https://github.com/Al2800/ShiftPro-Site/pull/38
 - Page URL(s) changed: https://shiftpro.uk/journal/how-to-build-a-fair-staff-rota.html, https://shiftpro.uk/journal/how-to-make-a-shift-rota.html, https://shiftpro.uk/journal/how-to-make-a-work-rota.html, https://shiftpro.uk/journal/how-to-plan-night-shifts.html, https://shiftpro.uk/journal/rotating-vs-fixed-shift-patterns.html, https://shiftpro.uk/journal/shift-rota-templates-and-patterns.html, https://shiftpro.uk/journal/shift-rota-vs-work-rota.html, https://shiftpro.uk/journal/track-actual-hours-and-pay.html, https://shiftpro.uk/journal/what-is-a-rolling-rota.html
 - Search query or queries that prompted it: User asked to make the ShiftPro app more obvious across the site. Most clicks come from NHS rota pages.
 - GSC numbers at the time: ShiftPro, 28 days: 41 clicks, 9,596 impressions, average position 13.9. NHS rota patterns page: 9 of 13 weekly clicks.
 - What changed: Added one short App Store card after the lead on each guide that had no App Store link beyond the header. The card reuses the existing article-callout style. Copy: "On your iPhone. Plan your rota, then track the shifts and pay you worked. ShiftPro is a paid download on the App Store. No account and no ads." Link text: "Get ShiftPro on the App Store". Campaign link https://apps.apple.com/app/id6757769405?pt=128448172&ct=web-banner-journal&mt=8. Titles, meta descriptions, H1s and existing body text were not changed. Pages that already had an in-article prompt were left as they are (home, guides hub, NHS shift rota patterns, what is a work rota, work rota app for iPhone, HSE shift rota patterns, NHS unsocial hours calculator). Sitemap lastmod was not changed.
-Result (check ~4 weeks after): 
+Result (check ~4 weeks after): 28 days, 22 Nov to 19 Dec 2026: site 47 clicks, 11,073 impressions, 0.42% CTR, average position 17.6. 7 days, 13 to 19 Dec: 15 clicks, 2,316 impressions, 0.65% CTR, recovering after the 11 to 16 Dec Cloudflare 526 outage. App Store Connect is not yet connected, so there is no direct install attribution for the App Store cards. 
 
 ## 2026-11-25 - PR #37
 - Date merged:
