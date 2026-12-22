@@ -1,5 +1,14 @@
 # SEO Changelog
 
+## 2026-12-22 - Internal links to the UK work rota laws guide
+- Date merged:
+- PR: (fill in after the PR exists)
+- Page URL(s) changed: https://shiftpro.uk/journal/what-is-a-work-rota.html, https://shiftpro.uk/journal/nhs-shift-rota-patterns.html, https://shiftpro.uk/journal/how-to-make-a-work-rota.html, sitemap.xml
+- Search query or queries that prompted it: "work rotas law uk" (0 clicks / 39 impressions / position 48.2), "work rotas law" (0 / 33 / 47.7), "work rota laws uk" (0 / 14 / 55.6), "what are the laws on rotas" (0 / 10 / 78.5), "uk rota law" (0 / 8 / 57.5). Search Console URL Inspection on 22 Dec 2026: https://shiftpro.uk/journal/work-rota-laws-uk.html is "URL is unknown to Google".
+- GSC numbers at the time: sc-domain:shiftpro.uk, 23 Nov to 20 Dec 2026. Law queries above, all 0 clicks. 28-day page figures supplied with the task: /journal/what-is-a-work-rota.html 1 click / 4,194 impressions / position 12.8; /journal/nhs-shift-rota-patterns.html 41 clicks / 4,807 impressions / position 6.1; /journal/how-to-make-a-work-rota.html 3 clicks / 625 impressions / position 67.3. /journal/work-rota-laws-uk.html is in the sitemap, returns 200, and until this change the only internal links to it came from /journal/.
+- What changed: Added one contextual in-body link to /journal/work-rota-laws-uk.html on each of three guides. On /journal/what-is-a-work-rota.html the link sits in the UK legal basics section, after the notice paragraph (anchor: UK work rota laws). On /journal/nhs-shift-rota-patterns.html the link sits in the bank-shift paragraph that already covers the 11-hour rest gap (anchor: the UK rules on rest breaks and working time). App Store prompts and CTA layout on that page were left as they are. On /journal/how-to-make-a-work-rota.html the link sits after Step 4, where publishing and advance notice are discussed (anchor: how much notice your employer must give for rota changes). /journal/work-rota-laws-uk.html already links back to /journal/what-is-a-work-rota.html, has a self-referencing canonical, is not noindex, and is in the sitemap (lastmod 2026-12-02). Sitemap lastmod set to 2026-12-22 on the three edited guides. Article dateModified set to 2026-12-22 on those three pages. App Store links stay on https://apps.apple.com/app/id6757769405 (campaign params kept). No price, no "no subscription" and no "one-off" claim.
+Result (check ~4 weeks after):
+
 ## 2026-12-21 - Rolling rota guide rescue
 - Date merged:
 - PR: #41 https://github.com/Al2800/ShiftPro-Site/pull/41
@@ -97,7 +106,7 @@ Result (check ~4 weeks after): 28 days, 19 Nov to 16 Dec 2026: 2 clicks, 4,274 i
 - Search query or queries that prompted it: Irish hospital shift-change queries, country=irl. "hospital shift change times", "when do hospital shifts change", "what time is shift change at a hospital" and "what time do doctors change shifts" (each 1 impression), plus "ld shift meaning" and "rota meaning". No revealed query contained HSE or Ireland.
 - GSC numbers at the time: 23 Oct to 19 Nov 2026, country irl: 0 clicks, 50 impressions, CTR 0%, average position 6.1 (19 Nov incomplete). Revealed pages: NHS shift rota patterns 0 clicks / 5 impressions / position 8.4; what is a work rota 0 clicks / 4 impressions / position 7.75. 20 Aug to 19 Nov 2026, country irl: 0 clicks, 95 impressions, CTR 0%, position 6.32. Site-wide 23 Oct to 19 Nov 2026: 36 clicks, 8,086 impressions, CTR 0.445%, position 14.36.
 - What changed: New HSE guide at /journal/hse-shift-rota-patterns.html. Sources linked, checked 2026-11-20. Inbound link from the NHS page only. Hub card and CollectionPage hasPart entry. Sitemap URL and journal hub lastmod. Campaign CTA ct=web-hse-shift-rota-patterns. Did not edit what-is-a-work-rota.html. After merge: IndexNow (site key) and GSC Request indexing for the new URL.
-Result (check ~4 weeks after): 
+Result (check ~4 weeks after): 28 days, 23 Nov to 20 Dec 2026 (sc-domain:shiftpro.uk): /journal/hse-shift-rota-patterns.html 1 click / 122 impressions / position 6.9; country irl 1 click / 133 impressions (before: 23 Oct to 19 Nov, country irl 0 clicks / 50 impressions / position 6.1). Note the site was down with a Cloudflare 526 from 11 to 16 Dec.
 
 ## 2026-11-20 - PR #33
 - Date merged:
