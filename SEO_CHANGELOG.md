@@ -2,7 +2,7 @@
 
 ## 2026-12-22 - Internal links to the UK work rota laws guide
 - Date merged:
-- PR: (fill in after the PR exists)
+- PR: #42 https://github.com/Al2800/ShiftPro-Site/pull/42
 - Page URL(s) changed: https://shiftpro.uk/journal/what-is-a-work-rota.html, https://shiftpro.uk/journal/nhs-shift-rota-patterns.html, https://shiftpro.uk/journal/how-to-make-a-work-rota.html, sitemap.xml
 - Search query or queries that prompted it: "work rotas law uk" (0 clicks / 39 impressions / position 48.2), "work rotas law" (0 / 33 / 47.7), "work rota laws uk" (0 / 14 / 55.6), "what are the laws on rotas" (0 / 10 / 78.5), "uk rota law" (0 / 8 / 57.5). Search Console URL Inspection on 22 Dec 2026: https://shiftpro.uk/journal/work-rota-laws-uk.html is "URL is unknown to Google".
 - GSC numbers at the time: sc-domain:shiftpro.uk, 23 Nov to 20 Dec 2026. Law queries above, all 0 clicks. 28-day page figures supplied with the task: /journal/what-is-a-work-rota.html 1 click / 4,194 impressions / position 12.8; /journal/nhs-shift-rota-patterns.html 41 clicks / 4,807 impressions / position 6.1; /journal/how-to-make-a-work-rota.html 3 clicks / 625 impressions / position 67.3. /journal/work-rota-laws-uk.html is in the sitemap, returns 200, and until this change the only internal links to it came from /journal/.
