@@ -1,5 +1,14 @@
 # SEO Changelog
 
+## 2026-12-23 - Rotating shift cluster on the rotating vs fixed guide
+- Date merged:
+- PR:
+- Page URL(s) changed: https://shiftpro.uk/journal/rotating-vs-fixed-shift-patterns.html, sitemap.xml
+- Search query or queries that prompted it: Target cluster on this URL (clicks / impressions / position): "rotating shift" 0 / 26 / 82.2; "rotating shift pattern" 0 / 7 / 43.6; "rotating shift work" 0 / 6 / 82.5; "rotating shifts" 0 / 3 / 78.0; "permanent nights vs rotating" 0 / 4 / 27.3. Related queries landing on this page: "rolling rota meaning" 0 / 16 / 83.6; "what is a rolling rota" 0 / 16 / 52.4; "rota shift pattern" 0 / 13 / 86.8; "shift rotas" 0 / 9 / 42.6; "rota shift" 0 / 6 / 60.5; "permanent shift" 0 / 1 / 11.0; "panama shift pattern pros and cons" 0 / 3 / 82.7; "what is a panama shifr pattern" 0 / 3 / 52.0.
+- GSC numbers at the time: sc-domain:shiftpro.uk, final data 23 Nov to 20 Dec 2026, page: 1 click / 368 impressions / 0.27% CTR / position 29.1; previous 28 days 0 / 291 / position 32.7. Note the Cloudflare 526 outage 11 to 16 Dec.
+- What changed: Title, meta description, Open Graph, Twitter and Article JSON-LD now target rotating shift and rotating vs fixed shifts in plain UK English (title 30 characters, meta 141). Opening answer under the H1: a rotating shift pattern moves staff between earlies, lates and nights; a fixed shift keeps the same hours. Added a short Rolling rota or rotating shifts note with a descriptive link to /journal/what-is-a-rolling-rota.html, so rolling-rota intent is handed to that guide. /journal/what-is-a-rolling-rota.html was not edited. Added sourced sections on rotating shift work, health and rest in the UK, and permanent nights vs rotating shifts, with links to HSE HSG256, HSE good practice guidelines, HSE fatigue, GOV.UK rest breaks, compensatory rest, night working hours and night work health assessments, and NHS Employers shift-worker guidance, checked 23 December 2026. One line points named cycles to /journal/shift-rota-templates-and-patterns.html. That guide was not edited, and Panama was not defined here because UK sources do not give one agreed Panama pattern and the patterns guide does not cover it. Four FAQs with matching FAQPage JSON-LD: What is a rotating shift?; Are rotating shifts worse than permanent nights?; What is the difference between a rotating shift and a rolling rota?; What is a fixed shift? Existing App Store campaign links kept (ct=web-rotating-vs-fixed-shift-patterns and ct=web-banner-journal). Copy stays on paid download, no account and no ads. No price is named. Live UK listing checked 23 Dec 2026: still v1.0, a paid download, with ShiftPro Premium subscriptions still offered. Article dateModified and sitemap lastmod set to 2026-12-23.
+Result (check ~4 weeks after):
+
 ## 2026-12-23 - Rota meaning cluster on the work rota guide
 - Date merged:
 - PR: #43 https://github.com/Al2800/ShiftPro-Site/pull/43
