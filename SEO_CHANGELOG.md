@@ -2,7 +2,7 @@
 
 ## 2026-12-23 - Rota meaning cluster on the work rota guide
 - Date merged:
-- PR: (this PR)
+- PR: #43 https://github.com/Al2800/ShiftPro-Site/pull/43
 - Page URL(s) changed: https://shiftpro.uk/journal/what-is-a-work-rota.html, sitemap.xml
 - Search query or queries that prompted it: "rota meaning" cluster. Meaning-style queries on this URL total 919 impressions, 0 clicks, impression-weighted position 12.0. Top queries on the page (clicks / impressions / position): "rota meaning" 0 / 321 / 12.7; "work rota" 0 / 214 / 24.3; "what is a rota" 0 / 109 / 15.3; "work rota meaning" 0 / 79 / 11.1; "rolling rota" 0 / 55 / 33.4; "rolling rota meaning" 0 / 55 / 18.1; "shift rotas" 0 / 49 / 50.2; "what is a rolling rota" 0 / 48 / 23.9; "rota shift" 0 / 46 / 35.0; "shift rota" 0 / 46 / 49.7; "work rotas law uk" 0 / 37 / 52.1; "work rotas law" 0 / 32 / 47.4; "how does a rolling rota work" 0 / 29 / 24.8; "what is rota" 0 / 27 / 10.0; "work rota abbreviations" 0 / 27 / 24.0; "what does rota mean" 0 / 26 / 9.8; "how far in advance should you get a work rota uk" 0 / 25 / 33.4; "rota full form in shift" 0 / 25 / 22.9; "whats a rota" 0 / 23 / 10.1; "rota meaning in job" 0 / 17 / 7.2.
 - GSC numbers at the time: sc-domain:shiftpro.uk, final data 24 Nov to 21 Dec 2026, page filter this URL: 1 click / 4,166 impressions / 0.02% CTR / position 12.9. Last 7 days, 15 to 21 Dec: 0 clicks / 737 impressions / position 14.6. Site, same 28 days: 49 clicks / 11,259 impressions / 0.44% CTR / position 17.6. A Cloudflare 526 outage took the site down 11 to 16 Dec. Google's November 2026 core update finished on 24 Nov. Earlier title and lead rewrites in PR #31, #33 and #35, and the internal link in PR #42, did not move this page onto page 1 for the meaning cluster.
