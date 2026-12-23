@@ -2,7 +2,7 @@
 
 ## 2026-12-23 - Rotating shift cluster on the rotating vs fixed guide
 - Date merged:
-- PR:
+- PR: #44 https://github.com/Al2800/ShiftPro-Site/pull/44
 - Page URL(s) changed: https://shiftpro.uk/journal/rotating-vs-fixed-shift-patterns.html, sitemap.xml
 - Search query or queries that prompted it: Target cluster on this URL (clicks / impressions / position): "rotating shift" 0 / 26 / 82.2; "rotating shift pattern" 0 / 7 / 43.6; "rotating shift work" 0 / 6 / 82.5; "rotating shifts" 0 / 3 / 78.0; "permanent nights vs rotating" 0 / 4 / 27.3. Related queries landing on this page: "rolling rota meaning" 0 / 16 / 83.6; "what is a rolling rota" 0 / 16 / 52.4; "rota shift pattern" 0 / 13 / 86.8; "shift rotas" 0 / 9 / 42.6; "rota shift" 0 / 6 / 60.5; "permanent shift" 0 / 1 / 11.0; "panama shift pattern pros and cons" 0 / 3 / 82.7; "what is a panama shifr pattern" 0 / 3 / 52.0.
 - GSC numbers at the time: sc-domain:shiftpro.uk, final data 23 Nov to 20 Dec 2026, page: 1 click / 368 impressions / 0.27% CTR / position 29.1; previous 28 days 0 / 291 / position 32.7. Note the Cloudflare 526 outage 11 to 16 Dec.
