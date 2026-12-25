@@ -1,5 +1,14 @@
 # SEO Changelog
 
+## 2026-12-25 - Hospital shift change times guide
+- Date merged:
+- PR: pending
+- Page URL(s) changed: https://shiftpro.uk/journal/hospital-shift-change-times.html (new), https://shiftpro.uk/journal/nhs-shift-rota-patterns.html, https://shiftpro.uk/journal/, sitemap.xml
+- Search query or queries that prompted it: Hospital shift change and handover queries landing on /journal/nhs-shift-rota-patterns.html. Top queries (clicks / impressions / position): "what time do hospital staff change over" 0 / 23 / 3.3; "what time is shift change at the hospital" 0 / 15 / 4.7; "hospital shift change times uk" 0 / 14 / 4.1; "what time is handover in hospitals" 0 / 11 / 10.1; "what time is handover in hospitals uk" 0 / 10 / 8.8; "what time do nurses change shifts" 0 / 9 / 5.8; "what time is hospital shift change" 0 / 7 / 4.3; "what time do doctors change shifts" 0 / 4 / 6.8. Cluster of 23 queries: 0 clicks / 132 impressions / average position 5.5.
+- GSC numbers at the time: sc-domain:shiftpro.uk, 26 Nov to 23 Dec 2026. Cluster above: 0 clicks from 132 impressions at average position 5.5, all landing on /journal/nhs-shift-rota-patterns.html, where the answer sat in one FAQ. NHS page, same 28 days: 43 clicks / 4,807 impressions / position 6.3.
+- What changed: New guide at /journal/hospital-shift-change-times.html answering what time hospital shifts change in the UK. Opening answer uses the same long-day hours as the NHS guide (usually 07:00 to 19:30 or 07:30 to 20:00) and the 30-minute handover overlap. Added a table of typical ward changeovers for early, late, long day and night, a short handover section, a note that doctors often hand over later than nurses, and a note that exact times vary by trust and ward. Five FAQs matching the query wording, with the same text in FAQPage JSON-LD. In-body and end App Store CTAs use https://apps.apple.com/app/id6757769405?pt=128448172&ct=web-hospital-shift-change-times&mt=8. Copy stays on paid download, no account and no ads. No price, no "no subscription" and no "one-off" claim. Live UK listing checked 25 Dec 2026: still v1.0, a paid download, with ShiftPro Premium subscriptions still offered. One contextual link added in the NHS page FAQ "What time are shift changes at UK hospitals?". NHS page title, meta and CTA layout unchanged. Hub listing and CollectionPage hasPart updated. Links from the new page to /journal/nhs-shift-rota-patterns.html and /tools/nhs-unsocial-hours-calculator.html. Article dateModified on the NHS page and sitemap lastmod on the NHS page set to 2026-12-25. New URL added to the sitemap with lastmod 2026-12-25.
+Result (check ~4 weeks after):
+
 ## 2026-12-23 - Rotating shift cluster on the rotating vs fixed guide
 - Date merged:
 - PR: #44 https://github.com/Al2800/ShiftPro-Site/pull/44
