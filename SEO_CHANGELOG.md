@@ -2,7 +2,7 @@
 
 ## 2026-12-25 - Hospital shift change times guide
 - Date merged:
-- PR: pending
+- PR: #45 https://github.com/Al2800/ShiftPro-Site/pull/45
 - Page URL(s) changed: https://shiftpro.uk/journal/hospital-shift-change-times.html (new), https://shiftpro.uk/journal/nhs-shift-rota-patterns.html, https://shiftpro.uk/journal/, sitemap.xml
 - Search query or queries that prompted it: Hospital shift change and handover queries landing on /journal/nhs-shift-rota-patterns.html. Top queries (clicks / impressions / position): "what time do hospital staff change over" 0 / 23 / 3.3; "what time is shift change at the hospital" 0 / 15 / 4.7; "hospital shift change times uk" 0 / 14 / 4.1; "what time is handover in hospitals" 0 / 11 / 10.1; "what time is handover in hospitals uk" 0 / 10 / 8.8; "what time do nurses change shifts" 0 / 9 / 5.8; "what time is hospital shift change" 0 / 7 / 4.3; "what time do doctors change shifts" 0 / 4 / 6.8. Cluster of 23 queries: 0 clicks / 132 impressions / average position 5.5.
 - GSC numbers at the time: sc-domain:shiftpro.uk, 26 Nov to 23 Dec 2026. Cluster above: 0 clicks from 132 impressions at average position 5.5, all landing on /journal/nhs-shift-rota-patterns.html, where the answer sat in one FAQ. NHS page, same 28 days: 43 clicks / 4,807 impressions / position 6.3.
