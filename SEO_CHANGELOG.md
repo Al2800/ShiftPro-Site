@@ -2,7 +2,7 @@
 
 ## 2026-12-31 - Rota app page and inbound links
 - Date merged:
-- PR: pending
+- PR: #47 https://github.com/Al2800/ShiftPro-Site/pull/47
 - Page URL(s) changed: https://shiftpro.uk/journal/work-rota-app-for-iphone.html, https://shiftpro.uk/journal/nhs-nurse-hca-shift-patterns.html, https://shiftpro.uk/journal/how-to-make-a-work-rota.html, sitemap.xml
 - Search query or queries that prompted it: "rota app" (0 clicks / 44 impressions / position 17.5, landing on /journal/work-rota-app-for-iphone.html). Related queries on that page: "rota apps" 0 / 6 / 68; "rota application" 0 / 3 / 64; "it rota app" 0 / 2 / 58.
 - GSC numbers at the time: sc-domain:shiftpro.uk, 28 days 2 to 29 Dec 2026. /journal/work-rota-app-for-iphone.html (created 2026-12-18): 0 clicks, 88 impressions, average position 23.2. Query "rota app" lands there: 0 clicks, 44 impressions, position 17.5. /journal/how-to-make-a-work-rota.html: 705 impressions, position 69.8. /journal/nhs-nurse-hca-shift-patterns.html went live on 30 Dec and had no links to the rota app page.
