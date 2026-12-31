@@ -1,5 +1,14 @@
 # SEO Changelog
 
+## 2026-12-31 - Rota app page and inbound links
+- Date merged:
+- PR: pending
+- Page URL(s) changed: https://shiftpro.uk/journal/work-rota-app-for-iphone.html, https://shiftpro.uk/journal/nhs-nurse-hca-shift-patterns.html, https://shiftpro.uk/journal/how-to-make-a-work-rota.html, sitemap.xml
+- Search query or queries that prompted it: "rota app" (0 clicks / 44 impressions / position 17.5, landing on /journal/work-rota-app-for-iphone.html). Related queries on that page: "rota apps" 0 / 6 / 68; "rota application" 0 / 3 / 64; "it rota app" 0 / 2 / 58.
+- GSC numbers at the time: sc-domain:shiftpro.uk, 28 days 2 to 29 Dec 2026. /journal/work-rota-app-for-iphone.html (created 2026-12-18): 0 clicks, 88 impressions, average position 23.2. Query "rota app" lands there: 0 clicks, 44 impressions, position 17.5. /journal/how-to-make-a-work-rota.html: 705 impressions, position 69.8. /journal/nhs-nurse-hca-shift-patterns.html went live on 30 Dec and had no links to the rota app page.
+- What changed: On /journal/work-rota-app-for-iphone.html the H1 is now "Rota app for iPhone" and the opening answers the plain query "rota app". Title tag kept close to the previous one and still leads with "Rota App". Meta description, Open Graph, Twitter and Article JSON-LD mention repeating or rolling rotas and nights that cross midnight. Added a short section on what to look for in a rota app: repeating shift patterns and rolling rotas, nights that cross midnight, logging actual hours against the roster, pay estimates, and privacy with no account, and how ShiftPro handles each, using only features already described on the page and the rest of the site. Four FAQs with matching FAQPage JSON-LD: What is a rota app?; Is there a rota app for iPhone?; Can a rota app handle a rolling rota?; Can a rota app log hours that differ from the roster? App Store links stay on https://apps.apple.com/app/id6757769405 with the existing campaign params (ct=web-work-rota-app-for-iphone). Copy stays on paid download, no account and no ads. No price, no "no subscription" and no "one-off" claim. Live UK listing checked 31 Dec 2026: still v1.0, a paid download, with ShiftPro Premium subscriptions still offered. One contextual link added on /journal/nhs-nurse-hca-shift-patterns.html after the example weeks (anchor: a rota app on your iPhone) and one on /journal/how-to-make-a-work-rota.html in the closing paragraph for individual shift workers (same anchor). NHS rota page and work rota guide already linked to the rota app page and were left alone. Article dateModified and sitemap lastmod set to 2026-12-31 on the three edited pages.
+Result (check ~4 weeks after):
+
 ## 2026-12-30 - NHS nurse and HCA shift patterns guide
 - Date merged:
 - PR: #46 https://github.com/Al2800/ShiftPro-Site/pull/46
@@ -70,7 +79,7 @@ Result (check ~4 weeks after):
 - Search query or queries that prompted it: None. Correctness update to the worked rota example and related guide.
 - GSC numbers at the time: No rows for either exact page over 28 final days through 7 December 2026.
 - What changed: Clarified start-date alignment, dated overnight shifts by their start, and distinguished one 12-hour shift per day from day-and-night coverage. Matched rolling-rota answers and FAQ data to the distinction between 8- and 14-day cycles.
-Result (check ~4 weeks after):
+Result (check ~4 weeks after): 28 days, 2 to 29 Dec 2026: shift-rota-templates-and-patterns.html 0 clicks, 1 impression, position 7.0; what-is-a-rolling-rota.html no rows. Baseline was no rows, so no measurable change.
 
 ## 2026-12-10 - Corrected the Continental rota example
 - Date merged: 2026-12-10
@@ -79,7 +88,7 @@ Result (check ~4 weeks after):
 - Search query or queries that prompted it: None. Correctness update for readers copying a shift pattern.
 - GSC numbers at the time: No rows for this exact page over 28 final days through 7 December 2026.
 - What changed: Replaced the incomplete 19-day sequence with an illustrative 28-day sequence and confirmed four teams starting seven positions apart cover every shift type daily. Clarified how the 8-day cycle moves across weekdays. Replaced a fatigue guarantee with qualified wording and linked HSE guidance, checked 10 December 2026.
-Result (check ~4 weeks after):
+Result (check ~4 weeks after): 28 days, 2 to 29 Dec 2026: shift-rota-templates-and-patterns.html 0 clicks, 1 impression, position 7.0; what-is-a-rolling-rota.html no rows. Baseline was no rows, so no measurable change.
 
 ## 2026-12-09 - NHS exception reporting
 - Date merged: 2026-12-09
