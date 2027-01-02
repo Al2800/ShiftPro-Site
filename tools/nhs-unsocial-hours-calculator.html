@@ -159,13 +159,15 @@
     var row = document.createElement("div");
     row.className = "calc-shift";
     var errorId = "shift-time-error-" + (++nextShiftId);
+    var breakErrorId = "shift-break-error-" + nextShiftId;
     row.innerHTML =
       '<label class="calc-field"><span>Date</span><input type="date" class="s-date" value="' + date + '"></label>' +
       '<label class="calc-field"><span>Start</span><input type="time" class="s-start" value="' + start + '"></label>' +
       '<label class="calc-field"><span>Finish</span><input type="time" class="s-end" value="' + end + '"></label>' +
       '<label class="calc-field"><span>Unpaid break (min)</span><input type="number" inputmode="numeric" min="0" step="5" class="s-break" value="' + brk + '"></label>' +
       '<button type="button" class="calc-remove" aria-label="Remove shift">×</button>' +
-      '<p id="' + errorId + '" class="calc-hint s-time-error" style="grid-column:1 / -1;margin:0" hidden>Start and finish are the same. Enter different times to include this shift in the estimate.</p>';
+      '<p id="' + errorId + '" class="calc-hint s-time-error" style="grid-column:1 / -1;margin:0" hidden>Start and finish are the same. Enter different times to include this shift in the estimate.</p>' +
+      '<p id="' + breakErrorId + '" class="calc-hint s-break-error" style="grid-column:1 / -1;margin:0" hidden>Unpaid break must be between zero and the shift length. Correct it to include this shift in the estimate.</p>';
     shiftsEl.appendChild(row);
   }
 
@@ -220,12 +222,25 @@
       if (sameTime) {
         finishInput.setAttribute("aria-invalid", "true");
         finishInput.setAttribute("aria-describedby", timeError.id);
-        return;
+      } else {
+        finishInput.removeAttribute("aria-invalid");
+        finishInput.removeAttribute("aria-describedby");
       }
-      finishInput.removeAttribute("aria-invalid");
-      finishInput.removeAttribute("aria-describedby");
-      var brk = Math.max(0, parseFloat(row.querySelector(".s-break").value) || 0);
-      if (!date || !start || !end) return;
+      var breakInput = row.querySelector(".s-break");
+      var breakError = row.querySelector(".s-break-error");
+      var brk = breakInput.value === "" ? 0 : Number(breakInput.value);
+      var validTimes = Boolean(start && end && !sameTime);
+      var duration = validTimes ? (toMinutes(end) - toMinutes(start) + 1440) % 1440 : 0;
+      var badBreak = breakInput.validity.badInput || !Number.isFinite(brk) || brk < 0 || (validTimes && brk > duration);
+      breakError.hidden = !badBreak;
+      if (badBreak) {
+        breakInput.setAttribute("aria-invalid", "true");
+        breakInput.setAttribute("aria-describedby", breakError.id);
+      } else {
+        breakInput.removeAttribute("aria-invalid");
+        breakInput.removeAttribute("aria-describedby");
+      }
+      if (!date || !validTimes || badBreak) return;
       var r = splitShift(date, start, end, brk);
       var basic = r.paid / 60 * rate;
       var enh = ((r.mins.night + r.mins.sat) * pct[0] + r.mins.sun * pct[1]) / 60 * rate;
