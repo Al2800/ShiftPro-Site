@@ -253,8 +253,9 @@
       if (r.mins.sun) parts.push(hours(r.mins.sun) + "h " + (r.bankHoliday ? "Sunday/bank holiday" : "Sunday"));
       var li = document.createElement("li");
       li.innerHTML = "<div><strong>" + DAYS[r.dow] + " " + date.split("-").reverse().join("/") + ", " + start + " to " + end + "</strong>" +
-        "<span>" + hours(r.paid) + " paid hours: " + parts.join(", ") +
-        (r.wholeShift ? ". More than half unsocial, so the whole shift is enhanced." : "") +
+        "<span>" + (r.paid === 0 ? "0 paid hours. No enhancement." :
+          hours(r.paid) + " paid hours: " + parts.join(", ") +
+          (r.wholeShift ? ". More than half unsocial, so the whole shift is enhanced." : "")) +
         (r.bankHoliday ? " Includes a bank holiday." : "") + "</span></div>" +
         "<b>+" + money(enh) + "</b>";
       list.appendChild(li);
